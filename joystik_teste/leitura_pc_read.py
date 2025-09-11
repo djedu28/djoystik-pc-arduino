@@ -32,15 +32,19 @@ while running:
             # Button released
             print(f"Button {event.button} released")
         elif event.type == pygame.JOYAXISMOTION:
-            # Handle analog stick and trigger movements
-            if event.axis == 0:  # Left Stick X-axis
-                print(f"Left Stick X: {event.value}")
-            elif event.axis == 1:  # Left Stick Y-axis
-                print(f"Left Stick Y: {event.value}")
-            elif event.axis == 2:  # Triggers (combined, typically)
-                print(f"Triggers: {event.value}")
-            else:
-                print("JOYAXISMOTION", event)
+            # # Handle analog stick and trigger movements
+            # if event.axis == 0:  # Left Stick X-axis
+            #     print(f"Left Stick X: {event.value}")
+            # elif event.axis == 1:  # Left Stick Y-axis
+            #     print(f"Left Stick Y: {event.value}")
+            # elif event.axis == 2:  # Triggers (combined, typically)
+            #     print(f"Triggers: {event.value}")
+            # else:
+            if abs(event.value) < 0.7:
+                pass
+            if abs(event.value) > 0.7:
+                print("axis", event.axis, event.value)
+            # print("JOYAXISMOTION", event)
             # ... and so on for other axes
         elif event.type == pygame.JOYHATMOTION:
             # Handle D-pad input
