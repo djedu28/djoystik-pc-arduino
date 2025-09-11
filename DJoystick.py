@@ -99,10 +99,6 @@ class XboxControllerReader:
             # Configurações dos joysticks
             self.left_deadzone = 0.19  # Zona morta esquerda
             self.right_deadzone = 0.19  # Zona morta direita
-
-            # Lista de portas seriais disponíveis
-            self.serial_ports = []
-            self.current_port = None
         else:
             print("Nenhum controle detectado!")
             sys.exit(1)
