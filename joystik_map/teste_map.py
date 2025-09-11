@@ -1,16 +1,7 @@
 import pygame
-import json
-import os
+from joystik_map.create_map import load_maps
 
 MAP_FILE = "controller_maps.json"  # ajuste o caminho conforme necessário
-
-
-def load_maps():
-    if os.path.exists(MAP_FILE):
-        with open(MAP_FILE, "r", encoding="utf-8") as f:
-            return json.load(f)
-    return {}
-
 
 pygame.init()
 pygame.joystick.init()
