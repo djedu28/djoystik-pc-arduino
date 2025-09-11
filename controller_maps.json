@@ -1,0 +1,84 @@
+{
+    "PS4 Controller": {
+        "A": [
+            "button",
+            0
+        ],
+        "B": [
+            "button",
+            1
+        ],
+        "X": [
+            "button",
+            2
+        ],
+        "Y": [
+            "button",
+            3
+        ],
+        "LB": [
+            "button",
+            9
+        ],
+        "RB": [
+            "button",
+            10
+        ],
+        "BACK": [
+            "button",
+            4
+        ],
+        "START": [
+            "button",
+            6
+        ],
+        "PAD_UP": [
+            "button",
+            11
+        ],
+        "PAD_D": [
+            "button",
+            12
+        ],
+        "PAD_L": [
+            "button",
+            13
+        ],
+        "PAD_R": [
+            "button",
+            14
+        ],
+        "LEFT_STICK_PRESS": [
+            "button",
+            7
+        ],
+        "RIGHT_STICK_PRESS": [
+            "button",
+            8
+        ],
+        "LEFT_STICK_X": [
+            "axis",
+            0
+        ],
+        "LEFT_STICK_Y": [
+            "axis",
+            1
+        ],
+        "RIGHT_STICK_X": [
+            "axis",
+            2
+        ],
+        "RIGHT_STICK_Y": [
+            "axis",
+            3
+        ],
+        "LEFT_TRIGGER": [
+            "axis",
+            4
+        ],
+        "RIGHT_TRIGGER": [
+            "axis",
+            5
+        ]
+    }
+}
