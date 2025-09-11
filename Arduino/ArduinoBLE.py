@@ -5,11 +5,13 @@ from typing import List, Optional
 
 class ArduinoBLE:
     def __init__(
-        self, port: str = "", baud_rate: int = 115200, bypass_select: bool = False
+        self, port: str = "", baud_rate: int = 115200, msg_end=r"\n",
+        bypass_select: bool = False
     ):
         self.port = port
         self.baud_rate = baud_rate
         self.serial_connection: Optional[serial.Serial] = None
+        self.msg_end = msg_end  # or r'\n' or r'\r\n' or r'\r' or ";" # Define o caractere de fim de mensagem
 
         if not bypass_select and port:
             self.connect()
@@ -30,9 +32,11 @@ class ArduinoBLE:
             sys.exit(1)
 
     def send_data(self, data: str):
+        if not data:
+            return
         if self.serial_connection and self.serial_connection.is_open:
             try:
-                self.serial_connection.write(data.encode())
+                self.serial_connection.write(f"{data}{self.msg_end}".encode())
             except serial.SerialException as e:
                 print(f"Erro ao enviar dados: {e}")
         else:
