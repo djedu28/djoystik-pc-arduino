@@ -7,10 +7,10 @@ joystick = pygame.joystick.Joystick(0)
 print(f"Joystick '{joystick.get_name()}' inicializado.")
 
 
-print(f"Controller Name: {controller.get_name()}")
-print(f"Number of Axes: {controller.get_numaxes()}")
-print(f"Number of Buttons: {controller.get_numbuttons()}")
-print(f"Number of Hats: {controller.get_numhats()}")
+print(f"Controller Name: {joystick.get_name()}")
+print(f"Number of Axes: {joystick.get_numaxes()}")
+print(f"Number of Buttons: {joystick.get_numbuttons()}")
+print(f"Number of Hats: {joystick.get_numhats()}")
 
     
 # Loop para ler e exibir os estados dos eixos
